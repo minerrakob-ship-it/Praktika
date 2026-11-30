@@ -13,12 +13,12 @@
 **Кратко о решении:** Проанализировано 12 162 события по 1000 заявкам (standard, urgent, contract). Учтено рабочее время (пн-пт, 09:00–18:00). Выявлено расхождение с описанием: 25 событий датированы позже установленного среза — они вынесены отдельно. В итоговый список аномалий вошли 91 запись по 80 заявкам (пропуски этапов, раннее исполнение, несоответствие ролей, аномальные длительности и внеплановые проверки).
 
 **Материалы:**
-*   [Основной отчет по кейсу](1кейс_решение/solution.md) — методология, критерии и примеры
-*   [anomalies.csv](1кейс_решение/anomalies.csv) — список подозрительных заявок с пояснениями
-*   [duration_statistics.csv](1кейс_решение/duration_statistics.csv) — медианы и пороги длительностей
-*   [route_statistics.csv](1кейс_решение/route_statistics.csv) — частоты маршрутов
-*   [events_after_cutoff.csv](1кейс_решение/events_after_cutoff.csv) — события после даты среза
-*   [analyze.py](1кейс_решение/analyze.py) / [requirements.txt](1кейс_решение/requirements.txt) — код и зависимости
+*   [Основной отчет по кейсу](case1/solution.md) — методология, критерии и примеры
+*   [anomalies.csv](case1/anomalies.csv) — список подозрительных заявок с пояснениями
+*   [duration_statistics.csv](case1/duration_statistics.csv) — медианы и пороги длительностей
+*   [route_statistics.csv](case1/route_statistics.csv) — частоты маршрутов
+*   [events_after_cutoff.csv](case1/events_after_cutoff.csv) — события после даты среза
+*   [analyze.py](case1/analyze.py) / [requirements.txt](case1/requirements.txt) — код и зависимости
 
 ---
 
@@ -29,12 +29,12 @@
 **Кратко о решении:** Изучено 6508 событий по 1000 завершенным заявкам. Выделено 10 активностей, 12 переходов и 8 полных вариантов выполнения. Самый частый маршрут (567 заявок) — прямое согласование без возвратов. Всего успешно выполнена 911 заявок, 63 отклонены и 26 отменены. Возвраты на доработку встречаются у 156 заявок. Схема процесса построена с учетом развилок и возвратов.
 
 **Материалы:**
-*   [Основной отчет по кейсу](2кейс_решение/solution.md) — описание схемы, частоты и ограничения
-*   [process.png](2кейс_решение/process.png) — визуальная схема процесса
-*   [variants.csv](2кейс_решение/variants.csv) — 8 полных маршрутов и их доли
-*   [student_transitions.csv](2кейс_решение/student_transitions.csv) — пары соседних активностей
-*   [transition_frequencies.csv](2кейс_решение/transition_frequencies.csv) — частоты переходов
-*   [analyze.py](2кейс_решение/analyze.py) / [requirements.txt](2кейс_решение/requirements.txt) — код и зависимости
+*   [Основной отчет по кейсу](case2/solution.md) — описание схемы, частоты и ограничения
+*   [process.png](case2/process.png) — визуальная схема процесса
+*   [variants.csv](case2/variants.csv) — 8 полных маршрутов и их доли
+*   [student_transitions.csv](case2/student_transitions.csv) — пары соседних активностей
+*   [transition_frequencies.csv](case2/transition_frequencies.csv) — частоты переходов
+*   [analyze.py](case2/analyze.py) / [requirements.txt](case2/requirements.txt) — код и зависимости
 
 ---
 
@@ -52,13 +52,13 @@
 *Ограничения:* точный оптимальный лимит трафика и время использования бесплатного тарифа по этим данным определить нельзя.
 
 **Материалы:**
-*   [Основной отчет по кейсу](3кейс_решение/solution.md) — доказательства, гипотезы и ограничения
-*   [purchase_timing.csv](3кейс_решение/purchase_timing.csv) — интервалы до покупки
-*   [trial_conversion_fixed_cohort.csv](3кейс_решение/trial_conversion_fixed_cohort.csv) — конверсия за 7/14/30 дней
-*   [trial_cohorts.csv](3кейс_решение/trial_cohorts.csv) — конверсия по месяцам
-*   [order_statuses.csv](3кейс_решение/order_statuses.csv) — статистика статусов заказов
-*   [repeat_trial_candidates.csv](3кейс_решение/repeat_trial_candidates.csv) — кандидаты на повторный триал
-*   [device_identifier_collisions.csv](3кейс_решение/device_identifier_collisions.csv) — коллизии устройств
-*   [log_patterns.csv](3кейс_решение/log_patterns.csv) / [limit_error_sequences.csv](3кейс_решение/limit_error_sequences.csv) — паттерны логов и ошибок
-*   [data_quality.json](3кейс_решение/data_quality.json) / [source_manifest.csv](3кейс_решение/source_manifest.csv) — проверки данных и чек-суммы
-*   [analyze.py](3кейс_решение/analyze.py) / [analyze_logs.py](3кейс_решение/analyze_logs.py) / [requirements.txt](3кейс_решение/requirements.txt) — код и зависимости
+*   [Основной отчет по кейсу](case3/solution.md) — доказательства, гипотезы и ограничения
+*   [purchase_timing.csv](case3/purchase_timing.csv) — интервалы до покупки
+*   [trial_conversion_fixed_cohort.csv](case3/trial_conversion_fixed_cohort.csv) — конверсия за 7/14/30 дней
+*   [trial_cohorts.csv](case3/trial_cohorts.csv) — конверсия по месяцам
+*   [order_statuses.csv](case3/order_statuses.csv) — статистика статусов заказов
+*   [repeat_trial_candidates.csv](case3/repeat_trial_candidates.csv) — кандидаты на повторный триал
+*   [device_identifier_collisions.csv](case3/device_identifier_collisions.csv) — коллизии устройств
+*   [log_patterns.csv](case3/log_patterns.csv) / [limit_error_sequences.csv](case3/limit_error_sequences.csv) — паттерны логов и ошибок
+*   [data_quality.json](case3/data_quality.json) / [source_manifest.csv](case3/source_manifest.csv) — проверки данных и чек-суммы
+*   [analyze.py](case3/analyze.py) / [analyze_logs.py](case3/analyze_logs.py) / [requirements.txt](case3/requirements.txt) — код и зависимости
