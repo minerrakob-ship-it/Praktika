@@ -97,4 +97,4 @@ CSV разделены точкой с запятой и не имеют заг�
 ```bash
 python -m pip install -r requirements.txt
 python analyze.py --data "../3кейс/data" --output .
-python analyze_logs.py --archive "../3кейс/data/logs.zip" --cache log_cache --output .
+python analyze_logs.py --archive "../case3/data/logs.zip" --cache log_cache --output .
