@@ -77,4 +77,4 @@
 
 ```bash
 python -m pip install -r requirements.txt
-python analyze.py --input "../1кейс/students.csv" --output .
+python analyze.py --input "../case1/students.csv" --output .
